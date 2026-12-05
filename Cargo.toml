@@ -20,7 +20,7 @@
 [target.'cfg(target_os = "windows")'.dependencies]
   # Official Microsoft Rust/Win32 bindings; used for WTS session enumeration (active/logged-in
   # users) and DXGI adapter enumeration (GPU model names)
-  windows = { version = "0.62", features = [
+  windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_System_RemoteDesktop",
     "Win32_Graphics_Dxgi",
